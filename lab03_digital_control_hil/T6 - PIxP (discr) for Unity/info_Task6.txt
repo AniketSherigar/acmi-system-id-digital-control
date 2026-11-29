@@ -1,0 +1,6 @@
+* Copy files from Task3 over here
+
+* Rename m-file from L3T3.m to L3T6.m
+
+Now try to implement the digital control loop … 
+that is a Little tricky because of the "old values" that need to be stored

@@ -1,0 +1,2 @@
+* Video speaks of steps 0...7; correct is 2.1) ... 2.8)
+* Video speaks of changing b0 to 2; correct is changing a0 to 10
