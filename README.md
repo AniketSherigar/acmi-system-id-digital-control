@@ -95,5 +95,5 @@
 * **Offline Replay:** Analysis scripts (`Task4inspect.m`, `Task5inspect.m`, `Task6inspect.m`, `L3T2_run.m`, `L3T4_PIxP_run.m`, `Task7.m`) run directly in MATLAB with the included `.mat` files and `.slx` models.
 
 ```bash
-git clone [https://github.com/](https://github.com/)Anniii001/acmi-system-id-digital-control.git
+git clone [https://github.com/](https://github.com/)AniketSherigar/acmi-system-id-digital-control.git
 ```
